@@ -2,7 +2,7 @@
 
 ## 简介
 
-我是 **elissa1997**。2019 年，我给一盏 LED 灯写了个[网页开关](https://github.com/elissa1997/Pi-web)。最近公开了两个项目，一个用来管理本地代码和资料，另一个给 Minecraft 加了两种炮塔。
+我是 **elissa1997**。2019 年，我给一盏 LED 灯写了个[网页开关](https://github.com/elissa1997/Pi-web)。最近在做桌面项目管理工具和 Minecraft 模组。
 
 [个人主页](https://www.makedream.site/)　·　[博客](https://blog.makedream.site/)　·　[公开项目提交记录 ↗](https://github.com/search?q=author%3Aelissa1997+user%3Aelissa1997+is%3Apublic+-repo%3Aelissa1997%2Felissa1997+sort%3Acommitter-date-desc&type=commits)
 
@@ -37,7 +37,7 @@
 
 自动炮塔和双联高炮可装在 Minecraft 方块的任意一面。转轴、碰撞箱和瞄准方向共用一套[坐标变换](https://github.com/elissa1997/MC_Turrets_Mod/blob/main/src/main/java/site/makedream/creativeturrets/turret/control/MountFrame.java)。
 
-`Java` `Fabric`　[下载](https://github.com/elissa1997/MC_Turrets_Mod/releases/latest)
+`Java` `Fabric`　[下载模组](https://github.com/elissa1997/MC_Turrets_Mod/releases/latest)
 
 <details>
 <summary>双联高炮的实时音效合成</summary>
@@ -50,13 +50,13 @@
 
 ### 其他仓库
 
-| 仓库 | 简介 |
+| 仓库 | 内容 |
 | --- | --- |
-| [tool_tdesign_next](https://github.com/elissa1997/tool_tdesign_next) | [池塘边](https://tool.makedream.site/pond)用 Three.js 渲染水面，[水动力实验室](https://tool.makedream.site/shallow-water)用 WebGPU 求解浅水方程。 |
-| [blog_tdesign_next](https://github.com/elissa1997/blog_tdesign_next) | [MakeDream 博客](https://blog.makedream.site/)的网页界面，基于 Vue 3 和 TDesign。 |
-| [blog_expressjs_backend](https://github.com/elissa1997/blog_expressjs_backend) | 博客的 API 服务，使用 Express 和 Prisma。 |
-| [mcp_fund](https://github.com/elissa1997/mcp_fund) | 通过 MCP 查询基金历史净值、同类排名和指数行情。 |
-| [data-structure](https://github.com/elissa1997/data-structure) | 用 C 实现链表、栈、队列、二叉树和稀疏矩阵。 |
-| [Pi-web](https://github.com/elissa1997/Pi-web) | 用 PHP 读写树莓派的 GPIO 引脚，在网页上控制 LED。 |
+| [tool_tdesign_next](https://github.com/elissa1997/tool_tdesign_next) | [池塘边](https://tool.makedream.site/pond) · [水动力实验室](https://tool.makedream.site/shallow-water) |
+| [blog_tdesign_next](https://github.com/elissa1997/blog_tdesign_next) | [博客界面](https://blog.makedream.site/) · Vue 3 + TDesign |
+| [blog_expressjs_backend](https://github.com/elissa1997/blog_expressjs_backend) | 博客 API · Express + Prisma |
+| [mcp_fund](https://github.com/elissa1997/mcp_fund) | 基金净值与指数行情查询 |
+| [data-structure](https://github.com/elissa1997/data-structure) | 数据结构的 C 语言实现 |
+| [Pi-web](https://github.com/elissa1997/Pi-web) | 树莓派 GPIO 网页控制 |
 
 [全部仓库 ↗](https://github.com/elissa1997?tab=repositories)
