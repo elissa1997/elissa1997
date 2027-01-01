@@ -4,7 +4,7 @@
 
 ### <img src="assets/projecthub.svg" width="28" height="28" align="absmiddle" alt=""> [ProjectHub](https://github.com/elissa1997/ProjectHub) · 离线项目管理
 
-在同一窗口查看多个 Git 和 SVN 仓库的改动。任务卡片可以关联本地文件，点一下就能打开对应的设计稿或文档。
+在同一窗口查看多个 Git 和 SVN 仓库的改动，从看板上的任务卡片直接打开关联的本地设计稿和文档。
 
 `Tauri 2` `Vue 3` `Rust` `SQLite`　[下载](https://github.com/elissa1997/ProjectHub/releases/latest)
 
@@ -22,7 +22,7 @@
 
 ### <img src="assets/turrets.svg" width="28" height="28" align="absmiddle" alt=""> [MC_Turrets_Mod](https://github.com/elissa1997/MC_Turrets_Mod) · 炮塔模组
 
-为 Minecraft 创造模式加入自动炮塔和可手动操控的双联高炮。两种炮塔都能装在方块的任意一面，转轴、碰撞箱和瞄准方向共用一套[坐标变换](https://github.com/elissa1997/MC_Turrets_Mod/blob/main/src/main/java/site/makedream/creativeturrets/turret/control/MountFrame.java)。
+自动炮塔和双联高炮可装在 Minecraft 方块的任意一面。转轴、碰撞箱和瞄准方向共用一套[坐标变换](https://github.com/elissa1997/MC_Turrets_Mod/blob/main/src/main/java/site/makedream/creativeturrets/turret/control/MountFrame.java)。
 
 `Java` `Fabric`　[下载](https://github.com/elissa1997/MC_Turrets_Mod/releases/latest)
 
