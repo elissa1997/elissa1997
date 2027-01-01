@@ -20,48 +20,23 @@
 
 ## 项目仓库
 
-### <img src="assets/projecthub.svg" width="28" height="28" align="absmiddle" alt=""> [ProjectHub](https://github.com/elissa1997/ProjectHub) · 离线项目管理
+### <img src="assets/projecthub.svg" width="28" height="28" align="absmiddle" alt=""> [ProjectHub](https://github.com/elissa1997/ProjectHub)
 
-在同一窗口查看多个 Git 和 SVN 仓库的改动，从看板上的任务卡片直接打开关联的本地设计稿和文档。
+一款离线项目管理工具，把代码、设计稿、文档和待办事项按项目整理在一起。
 
-`Tauri 2` `Vue 3` `Rust` `SQLite`　[下载](https://github.com/elissa1997/ProjectHub/releases/latest)
+### <img src="assets/turrets.svg" width="28" height="28" align="absmiddle" alt=""> [MC_Turrets_Mod](https://github.com/elissa1997/MC_Turrets_Mod)
 
-<details>
-<summary>仓库视图与文件同步</summary>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elissa1997/ProjectHub/main/docs/screenshots/code-dark.png">
-  <img alt="ProjectHub 的多仓库视图" src="https://raw.githubusercontent.com/elissa1997/ProjectHub/main/docs/screenshots/code-light.png">
-</picture>
-
-文件保留在原目录，SQLite 保存任务、标签和文件备注。用资源管理器改动文件时，Rust 端的[目录监听器](https://github.com/elissa1997/ProjectHub/blob/main/src-tauri/src/services/watcher.rs)会合并短时间内的重复事件，再通知界面刷新。
-
-</details>
-
-### <img src="assets/turrets.svg" width="28" height="28" align="absmiddle" alt=""> [MC_Turrets_Mod](https://github.com/elissa1997/MC_Turrets_Mod) · 炮塔模组
-
-自动炮塔和双联高炮可装在 Minecraft 方块的任意一面。转轴、碰撞箱和瞄准方向共用一套[坐标变换](https://github.com/elissa1997/MC_Turrets_Mod/blob/main/src/main/java/site/makedream/creativeturrets/turret/control/MountFrame.java)。
-
-`Java` `Fabric`　[下载模组](https://github.com/elissa1997/MC_Turrets_Mod/releases/latest)
-
-<details>
-<summary>双联高炮的实时音效合成</summary>
-
-双联高炮每 54.5 毫秒开火一次，而 Minecraft 默认每 50 毫秒更新一次。如果音效跟着游戏刻走，连射时偶尔会多停一拍。
-
-[GdfAudioStream](https://github.com/elissa1997/MC_Turrets_Mod/blob/main/src/client/java/site/makedream/creativeturrets/client/audio/GdfAudioStream.java) 在 44.1 kHz 的音频流里按采样点安排每一声炮响，实时合成左右炮管交替开火的声音和回声。
-
-</details>
+为 Minecraft 创造模式添加两种炮塔，一种自动守卫基地，另一种可以由玩家操控。
 
 ### 其他仓库
 
-| 仓库 | 内容 |
+| 仓库 | 简介 |
 | --- | --- |
-| [tool_tdesign_next](https://github.com/elissa1997/tool_tdesign_next) | [池塘边](https://tool.makedream.site/pond) · [水动力实验室](https://tool.makedream.site/shallow-water) |
-| [blog_tdesign_next](https://github.com/elissa1997/blog_tdesign_next) | [博客界面](https://blog.makedream.site/) · Vue 3 + TDesign |
-| [blog_expressjs_backend](https://github.com/elissa1997/blog_expressjs_backend) | 博客 API · Express + Prisma |
-| [mcp_fund](https://github.com/elissa1997/mcp_fund) | 基金净值与指数行情查询 |
-| [data-structure](https://github.com/elissa1997/data-structure) | 数据结构的 C 语言实现 |
-| [Pi-web](https://github.com/elissa1997/Pi-web) | 树莓派 GPIO 网页控制 |
+| [tool_tdesign_next](https://github.com/elissa1997/tool_tdesign_next) | 图片压缩、全景预览和[水流模拟](https://tool.makedream.site/shallow-water)。 |
+| [blog_tdesign_next](https://github.com/elissa1997/blog_tdesign_next) | [个人博客](https://blog.makedream.site/)的文章列表和阅读页面。 |
+| [blog_expressjs_backend](https://github.com/elissa1997/blog_expressjs_backend) | 管理博客文章和评论。 |
+| [mcp_fund](https://github.com/elissa1997/mcp_fund) | 用 AI 助手查询基金净值和指数行情。 |
+| [data-structure](https://github.com/elissa1997/data-structure) | 链表、队列和二叉树等练习。 |
+| [Pi-web](https://github.com/elissa1997/Pi-web) | 在浏览器里控制树莓派连接的设备。 |
 
 [全部仓库 ↗](https://github.com/elissa1997?tab=repositories)
