@@ -1,8 +1,13 @@
 [![elissa1997 · 池塘边](assets/pond.svg)](https://tool.makedream.site/pond)
 
-## 简介
+## 技术栈
 
-我是 **elissa1997**。2019 年，我给一盏 LED 灯写了个[网页开关](https://github.com/elissa1997/Pi-web)。最近在做桌面项目管理工具和 Minecraft 模组。
+<picture>
+  <source media="(max-width: 960px) and (prefers-color-scheme: dark)" srcset="assets/stack/dark-compact.svg">
+  <source media="(max-width: 960px)" srcset="assets/stack/light-compact.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark.svg">
+  <img width="100%" src="assets/stack/light.svg" alt="JavaScript、TypeScript、Vue.js、Vite、Three.js、WebGPU、Rust、Tauri、Java、Node.js、Prisma、SQLite">
+</picture>
 
 [个人主页](https://www.makedream.site/)　·　[博客](https://blog.makedream.site/)　·　[公开项目提交记录 ↗](https://github.com/search?q=author%3Aelissa1997+user%3Aelissa1997+is%3Apublic+-repo%3Aelissa1997%2Felissa1997+sort%3Acommitter-date-desc&type=commits)
 
