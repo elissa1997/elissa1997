@@ -1,6 +1,19 @@
 [![elissa1997 · 池塘边](assets/pond.svg)](https://tool.makedream.site/pond)
 
-## 近期发布
+## 简介
+
+我是 **elissa1997**。2019 年，我给一盏 LED 灯写了个[网页开关](https://github.com/elissa1997/Pi-web)。最近公开了两个项目，一个用来管理本地代码和资料，另一个给 Minecraft 加了两种炮塔。
+
+[个人主页](https://www.makedream.site/)　·　[博客](https://blog.makedream.site/)　·　[公开项目提交记录 ↗](https://github.com/search?q=author%3Aelissa1997+user%3Aelissa1997+is%3Apublic+-repo%3Aelissa1997%2Felissa1997+sort%3Acommitter-date-desc&type=commits)
+
+<a href="https://github.com/search?q=author%3Aelissa1997+user%3Aelissa1997+is%3Apublic+-repo%3Aelissa1997%2Felissa1997+sort%3Acommitter-date-desc&amp;type=commits">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=elissa1997&amp;days=31&amp;bg_color=101e32&amp;color=a7bed3&amp;line=64d2cd&amp;point=ffc482&amp;area_color=4dc8c0&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;height=228&amp;radius=14">
+    <img width="100%" alt="近 31 天的 GitHub 贡献趋势，点击查看公开项目的提交记录" src="https://github-readme-activity-graph.vercel.app/graph?username=elissa1997&amp;days=31&amp;bg_color=f1f7fb&amp;color=465f78&amp;line=147e88&amp;point=b15d29&amp;area_color=32b4ae&amp;area=true&amp;hide_border=true&amp;hide_title=true&amp;height=228&amp;radius=14">
+  </picture>
+</a>
+
+## 项目仓库
 
 ### <img src="assets/projecthub.svg" width="28" height="28" align="absmiddle" alt=""> [ProjectHub](https://github.com/elissa1997/ProjectHub) · 离线项目管理
 
@@ -35,15 +48,15 @@
 
 </details>
 
-## 水面模拟
+### 其他仓库
 
-**[池塘边](https://tool.makedream.site/pond)**　`Three.js` `WebGL`<br>
-拨动水面时，波纹会推着纸船漂移。着色器根据水面的坡度和曲率，实时改变池底光斑的形状和亮度。
+| 仓库 | 简介 |
+| --- | --- |
+| [tool_tdesign_next](https://github.com/elissa1997/tool_tdesign_next) | [池塘边](https://tool.makedream.site/pond)用 Three.js 渲染水面，[水动力实验室](https://tool.makedream.site/shallow-water)用 WebGPU 求解浅水方程。 |
+| [blog_tdesign_next](https://github.com/elissa1997/blog_tdesign_next) | [MakeDream 博客](https://blog.makedream.site/)的网页界面，基于 Vue 3 和 TDesign。 |
+| [blog_expressjs_backend](https://github.com/elissa1997/blog_expressjs_backend) | 博客的 API 服务，使用 Express 和 Prisma。 |
+| [mcp_fund](https://github.com/elissa1997/mcp_fund) | 通过 MCP 查询基金历史净值、同类排名和指数行情。 |
+| [data-structure](https://github.com/elissa1997/data-structure) | 用 C 实现链表、栈、队列、二叉树和稀疏矩阵。 |
+| [Pi-web](https://github.com/elissa1997/Pi-web) | 用 PHP 读写树莓派的 GPIO 引脚，在网页上控制 LED。 |
 
-**[水动力实验室](https://tool.makedream.site/shallow-water)**　`WebGPU`<br>
-在 128 × 128 的网格上求解浅水方程。水面材质直接读取 GPU 计算的水深和流速，细波沿局部水流方向移动。
-
-> [!TIP]
-> 在水动力实验室选择「斜坡岩石」，把显示模式切到「流速」。按 <kbd>Enter</kbd> 造波，就能看到水流在岩石两侧分开。
-
-[水面模拟源码](https://github.com/elissa1997/tool_tdesign_next)　·　[MakeDream 博客](https://blog.makedream.site/)　·　[Fund Market MCP](https://github.com/elissa1997/mcp_fund)
+[全部仓库 ↗](https://github.com/elissa1997?tab=repositories)
