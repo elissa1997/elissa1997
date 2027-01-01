@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="320" viewBox="0 0 1280 320">
+<title>elissa1997 · Frontend Developer</title>
+<desc>A paper boat drifts past a tiny cabin on a mountain lake at dusk.</desc>
+<defs>
+  <clipPath id="frame"><rect width="1280" height="320" rx="22"/></clipPath>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#193c68"/><stop offset=".46" stop-color="#538db4"/><stop offset=".84" stop-color="#ffb590"/><stop offset="1" stop-color="#ffdc9e"/>
+  </linearGradient>
+  <radialGradient id="haze"><stop stop-color="#ffe7a8"/><stop offset=".45" stop-color="#ff9e84" stop-opacity=".68"/><stop offset="1" stop-color="#fa9c96" stop-opacity="0"/></radialGradient>
+  <linearGradient id="lake" x2="0" y2="1">
+    <stop stop-color="#5abdc7"/><stop offset=".38" stop-color="#277c9b"/><stop offset="1" stop-color="#0a3256"/>
+  </linearGradient>
+  <linearGradient id="shade">
+    <stop stop-color="#091a34"/><stop offset=".3" stop-color="#0b2242" stop-opacity=".97"/><stop offset=".69" stop-color="#0e2848" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fffde0"/><stop offset="1" stop-color="#ffda8b"/></linearGradient>
+  <linearGradient id="fold" x2=".3" y2="1"><stop stop-color="#fff8d7"/><stop offset="1" stop-color="#ffa763"/></linearGradient>
+  <path id="pine" d="M0 0l-6 19 3-1-8 15 5-2-10 17 6-1-11 17 18-3v9h6v-9l18 3-11-17 6 1-10-17 5 2-8-15 3 1Z"/>
+  <path id="light" d="M0-6Q.6-.6 5 0 1 .5 0 6-.8.7-5 0-.7-.6 0-6" fill="#fff6d0"/>
+  <path id="bird" d="M0 0q7-1 11 5 3-8 13-10-9 5-12 14Q7 2 0 0" fill="#223452"/>
+</defs>
+<g clip-path="url(#frame)">
+  <path fill="url(#sky)" d="M0 0h1280v180H0z"/>
+  <ellipse cx="915" cy="143" rx="380" ry="181" fill="url(#haze)"/>
+  <circle cx="915" cy="115" r="62" fill="#ffe4a8" opacity=".14"/>
+  <circle cx="915" cy="115" r="46" fill="url(#sun)"/>
+  <path fill="#ffe8c9" opacity=".43" d="M691 92l88-4 14-4 43 2 19 4 42 2zm258-18 45-4 15-5 38 1 27 5 48 2zm-131 41 37-4h42l41 3z"/>
+  <g fill="#fff9df">
+    <circle cx="695" cy="38" r="1.5"/><circle cx="770" cy="14" r="1"/><circle cx="830" cy="51" r="1.7"/>
+    <circle cx="1182" cy="15" r="1.4"/><circle cx="966" cy="33" r="1"/><circle cx="589" cy="64" r="2"/>
+    <use xlink:href="#light" x="752" y="49"/><use xlink:href="#light" x="1052" y="31"/>
+  </g>
+  <use xlink:href="#bird" x="796" y="68"/><use xlink:href="#bird" transform="translate(825 79) scale(.6)"/>
+  <path fill="#766e8d" d="M0 180V98l540 31 59-21 38 3 77-38 33 18 34 8 33 24 18-4 65 31 54-16 55-32 20 2 47-19 18-3 92-49 97 23v124Z"/>
+  <path fill="#475e81" d="M0 180V90l515-14 68-16 108 64 31-7 38 11 50 19 56 8 42 10 101-34 64-33 39-4 60-27 108-26v139Z"/>
+  <path fill="#264b6b" d="M0 179V61l492 9 91 38 57-2 46 23 33 5 61 24 59 7 44 14zm947-1 71-21 36-12 35-7 76-49 115-7v98Z"/>
+  <path fill="url(#lake)" d="M0 178h1280v142H0z"/>
+  <path fill="#153757" d="M0 178V82l506 14 60 27 51 6 41 16 63 15 25 10 58 8z"/>
+  <g fill="#102f4c">
+    <use xlink:href="#pine" transform="translate(593 87) scale(.95)"/><use xlink:href="#pine" transform="translate(621 98) scale(.8)"/>
+    <use xlink:href="#pine" transform="translate(650 130) scale(.5)"/><use xlink:href="#pine" transform="translate(676 126) scale(.6)"/>
+    <use xlink:href="#pine" transform="translate(693 145) scale(.38)"/>
+    <path d="M460 124q148 7 220 32l72 22 25 5H460Z"/>
+  </g>
+  <path fill="#143656" opacity=".58" d="M388 183h394l-208 13 134 3-212 21 111 3-210 34zm640 5 252-5v96l-140-34 83-5-150-19 122-4-86-13 57-4z"/>
+  <path fill="#ffe1a7" opacity=".92" d="M822 179h187l-88 4 48 4-128 1 68-5zm50 13 82 1-44 4zm38 9h68l-20 3zm-42 6 59 2-30 2zm76 11h41l-63 3z"/>
+  <g fill="#102840">
+    <path d="M1034 185l52-10 31-8 57-4 60-51 46-28v105l-199 1z"/>
+    <use xlink:href="#pine" transform="translate(1257 11) scale(2.2)"/><use xlink:href="#pine" transform="translate(1214 53) scale(1.65)"/>
+    <use xlink:href="#pine" transform="translate(1177 77) scale(1.4)"/><use xlink:href="#pine" transform="translate(1154 104) scale(1)"/>
+    <use xlink:href="#pine" transform="translate(1072 136) scale(.65)"/>
+  </g>
+  <g transform="translate(1084 121)">
+    <path fill="#432e40" d="M0 55V26L23 6l24 20v28Z"/><path fill="#22283d" d="M44 53V25h32v23z"/>
+    <path fill="#101f37" d="M-7 29 23 0h37l25 27H44L23 7 0 29Z"/><path fill="#ffbe78" d="M-8 29 23 0l24 27L23 5Z"/>
+    <path fill="#ffd480" d="M9 32h10v12H9zm18 0h9v20h-9zm25 0h7v9h-7zm10 0h6v9h-6z"/>
+    <circle cx="23" cy="20" r="4" fill="#ffdb8f"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#ffbc78" stroke-width="3" opacity=".68" d="M1091 192h36m-25 6h12m-20 9h15m13 6h6m-34 11h10"/>
+    <path stroke="#8ad9da" stroke-width="2.5" opacity=".55" d="M630 207h69m31-16h66m-68 28h36m-49 24h67m-206 21h101m404-25h49m32 9h39m-178 32h66m-138 16h40m-304-10h81m-193 16h58m-100-75h49"/>
+    <ellipse cx="904" cy="250" rx="142" ry="19" stroke="#72d4cd" stroke-width="2" opacity=".55" stroke-dasharray="169 49 153 86"/>
+    <ellipse cx="904" cy="250" rx="106" ry="10" stroke="#9be3dc" stroke-width="2.5"/>
+  </g>
+  <path fill="#ffaa72" opacity=".47" d="M842 251h116l-10 5-76 1 55 4-63 3zm42 21 49 2-23 4zm-5 12h27l-21 3z"/>
+  <g transform="translate(801 151)">
+    <path fill="#cf6647" d="M0 44l108 13 100-17-109 49Z"/>
+    <path fill="#fff1bd" d="M47 71 102 3l49 65-45 20Z"/><path fill="#ffac59" d="m102 3 49 65-45 20Z"/>
+    <path fill="#fffbe2" d="M0 44l123 55H45Z"/><path fill="url(#fold)" d="M208 40 158 99H45Z"/>
+    <path fill="#e97c50" d="M45 99 99 76l12 5z"/>
+  </g>
+  <path fill="url(#shade)" d="M0 0h1280v320H0z"/>
+  <use xlink:href="#light" x="555" y="114"/><use xlink:href="#light" x="412" y="48"/><use xlink:href="#light" x="1043" y="232"/><use xlink:href="#light" x="709" y="261"/>
+  <path fill="#ffc482" d="M73 94h47v5H73z"/>
+  <text x="68" y="188" fill="#fff9ea" font-family="Arial, Helvetica, sans-serif" font-size="102" font-weight="bold" letter-spacing="-4">elissa1997</text>
+  <text x="73" y="238" fill="#93e1dd" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" letter-spacing="4">FRONTEND DEVELOPER</text>
+</g>
+</svg>
