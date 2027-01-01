@@ -7,9 +7,9 @@
 
 ### 最近写的
 
-[**ProjectHub**](https://github.com/elissa1997/ProjectHub) 是我自己用的 [Windows 小工具](https://github.com/elissa1997/ProjectHub/releases/latest)。前后端分两个仓库，设计稿和文档又在别的文件夹，干脆写个桌面应用，把它们和待办放在一起。
+[**ProjectHub**](https://github.com/elissa1997/ProjectHub) 是我自己用的 [Windows 小工具](https://github.com/elissa1997/ProjectHub/releases/latest)。在同一个窗口里看前后端两个仓库的改动，翻设计稿，查待办。
 
-[**CreativeTurrets**](https://github.com/elissa1997/MC_Turrets_Mod) 是给 Minecraft 写的 [Fabric 模组](https://github.com/elissa1997/MC_Turrets_Mod/releases/latest)。先做了一座会自动瞄准的炮塔，后来又加了一门能坐上去开的双联高炮。两种都能倒挂在天花板上。
+[**CreativeTurrets**](https://github.com/elissa1997/MC_Turrets_Mod) 是个 [Minecraft 模组](https://github.com/elissa1997/MC_Turrets_Mod/releases/latest)。先做了个能倒挂在天花板上的自动炮塔，后来又加了门可以坐上去开的双联高炮。
 
 ---
 
